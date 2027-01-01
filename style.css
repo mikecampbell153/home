@@ -55,7 +55,8 @@ ul {
       gap: 10px;
       margin-top: 16px; 
   }
-.link-card {
+.link-card,
+.link-card-nohover {
   display: flex;
   justify-content: center;
   align-items: center;
