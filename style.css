@@ -35,6 +35,20 @@ ul {
   text-align: center;
   max-width: 500px;
   }
+.link-default:link,
+.link-default:visited {
+  color: #4a4a4a; /* dark grey */
+  text-decoration: none; /* remove underline */
+}
+.link-default:hover {
+  color: grey; 
+  text-decoration: underline;
+  cursor: pointer;
+}
+.link-default:active {
+  color: #0060B6;
+  text-decoration: none;
+}
 .links {
   display: flex;
       flex-direction: column;
